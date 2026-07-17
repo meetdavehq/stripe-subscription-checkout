@@ -1,0 +1,24 @@
+{
+  "name": "stripe-subscription-checkout",
+  "version": "1.0.0",
+  "description": "SaaS Stripe Checkout in subscription mode — create session, success page, dry-run demo",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "keywords": ["stripe", "subscription", "saas", "checkout", "billing", "finance"],
+  "author": {
+    "name": "Dave",
+    "email": "olumefundavid@gmail.com",
+    "url": "https://meetdave.space"
+  },
+  "homepage": "https://meetdave.space",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/meetdavehq/stripe-subscription-checkout.git"
+  },
+  "bugs": { "url": "https://github.com/meetdavehq/stripe-subscription-checkout/issues" },
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
